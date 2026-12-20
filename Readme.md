@@ -1,7 +1,7 @@
 # Walkable Vehivle Floor　OWML
 ## 概要
-Walkable Vehivle Floorは、移動する車両内でStationの安定性を得つつ自由に移動する機能を提供します
-これに原点シフト機能の追加を試みるものです
+-Walkable Vehivle Floorは、移動する車両内でStationの安定性を得つつ自由に移動する機能を提供します
+-これに原点シフト機能の追加を試みるものです
 
 # 目次
 - [ビルドプロセス](#ビルドプロセス)
